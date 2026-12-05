@@ -299,3 +299,5 @@ denominator. Harmless while the filter runs ahead of it, but worth tidying.
 - 2026-11-28 09:50 — photo corrections from user report (black pull-ups, FM black zip tops, FM zip & clip trouser, twin SS shirt, Peak Valley PV32 skirt photo removed, PV30 tassel photo); commit ba5365a
 
 - 2026-11-30 10:12 — 243 Colne / 147 Nelson / 213+14 overstock; 4 photos added; commit 1d0deab; verify passed
+
+- 2026-12-05 09:19 — 271 Colne / 147 Nelson / 204+15 overstock; 43 photos added/fixed (incl. Pendle Vale hoodie/tracksuit from Epos Now); commit 9ec9739; verify passed
