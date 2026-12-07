@@ -303,3 +303,5 @@ denominator. Harmless while the filter runs ahead of it, but worth tidying.
 - 2026-12-05 09:19 — 271 Colne / 147 Nelson / 204+15 overstock; 43 photos added/fixed (incl. Pendle Vale hoodie/tracksuit from Epos Now); commit 9ec9739; verify passed
 
 - 2026-12-05 15:31 — 240 Colne / 147 Nelson / 198+14 overstock; 5 photos tidied; commit bf513e8; verify passed
+
+- 2026-12-07 11:35 — 241 Colne / 148 Nelson / 198+14 overstock; 2 photos added; commit 29062a1; verify passed
