@@ -307,3 +307,5 @@ denominator. Harmless while the filter runs ahead of it, but worth tidying.
 - 2026-12-07 11:35 — 241 Colne / 148 Nelson / 198+14 overstock; 2 photos added; commit 29062a1; verify passed
 
 - 2026-12-07 11:43 — rule changes: Shadow Shorts exempt from Nelson min-2 (Nelson>Colne); all socks except football socks excluded from every list. Data refresh 241 Colne / 148 Nelson / 198+14 overstock (before sock exclusion); commits af8084f, 3b67ab6
+
+- 2026-12-07 14:50 — 235 Colne / 149 Nelson / 198+14 overstock (before sock exclusion); commit 28bc0af; verify passed
