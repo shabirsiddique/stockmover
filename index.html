@@ -969,6 +969,22 @@ svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
 
       <div class="status-banner" id="status-banner"></div>
 
+      <div id="scanner-wrapper" style="display: none;">
+        <div id="scanner-region"></div>
+        <button class="btn btn-secondary" id="btn-stop-scan">Stop scanner</button>
+      </div>
+
+      <div id="scan-controls">
+        <button class="btn btn-primary" id="btn-start-scan">📷 Scan barcode</button>
+        <details>
+          <summary>Type barcode manually</summary>
+          <div class="manual-entry" style="margin-top: 8px;">
+            <input type="text" id="manual-barcode" placeholder="Enter barcode" inputmode="numeric">
+            <button class="btn btn-primary btn-small" id="btn-manual-submit">Check</button>
+          </div>
+        </details>
+      </div>
+
       <div class="card" id="current-item-card">
         <div class="item-photo-wrap" id="item-photo-wrap">
           <img id="item-photo" alt="" style="display: none;">
@@ -985,22 +1001,6 @@ svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
           <strong id="need-qty">1</strong>
           <span><span id="need-label">pieces needed</span> (<span id="picked-qty">0</span> picked)</span>
         </div>
-      </div>
-
-      <div id="scanner-wrapper" style="display: none;">
-        <div id="scanner-region"></div>
-        <button class="btn btn-secondary" id="btn-stop-scan">Stop scanner</button>
-      </div>
-
-      <div id="scan-controls">
-        <button class="btn btn-primary" id="btn-start-scan">📷 Scan barcode</button>
-        <details>
-          <summary>Type barcode manually</summary>
-          <div class="manual-entry" style="margin-top: 8px;">
-            <input type="text" id="manual-barcode" placeholder="Enter barcode" inputmode="numeric">
-            <button class="btn btn-primary btn-small" id="btn-manual-submit">Check</button>
-          </div>
-        </details>
       </div>
 
       <div class="btn-row" style="margin-top: 12px;">
