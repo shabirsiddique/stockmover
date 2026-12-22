@@ -315,3 +315,4 @@ denominator. Harmless while the filter runs ahead of it, but worth tidying.
 - 2026-12-07 16:26 — 257 Colne / 149 Nelson / 197+14 overstock (225 / 148 / 186+14 after sock exclusion); 8 photos; commit 1520df9; verify passed
 
 - 2026-12-08 09:34 — 252 Colne / 147 Nelson / 197+14 overstock (220 / 146 / 186+14 after sock exclusion); 1 photo; commit f0e7396; verify passed
+- - 2026-12-22 14:40 — OK | rows: 245 | nelson: 245/245 (100.0%) | images +0 | commit 20635a4 | route: github-pages
